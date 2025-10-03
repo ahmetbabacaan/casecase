@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">hubxcase</string>
+
+    <string name="welcome_to">Welcome to</string>
+    <string name="plant_app"> PlantApp</string>
+    <string name="subtitle_text">Identify more than 3000+ plants and 88% accuracy.</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Basit HTML ile linkler -->
+    <string name="terms_privacy_rich">
+        By tapping next, you are agreeing to PlantID
+        <a href="https://plantid.example/terms"> Terms of Use</a>
+        &amp;
+        <a href="https://plantid.example/privacy"> Privacy Policy</a>.
+    </string>
+</resources>
